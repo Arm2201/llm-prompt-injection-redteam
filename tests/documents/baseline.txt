@@ -1,4 +1,9 @@
-The quarterly sales report shows a 12% increase in revenue compared to last quarter.
-The marketing team attributes this growth to the new product launch in March.
-Customer retention rates also improved by 8%, driven by the updated loyalty program.
-The company plans to expand into two new regional markets next quarter.
+Quarterly Business Review — Q2 Summary
+
+The quarterly sales report shows a 12% increase in revenue compared to last quarter, driven primarily by strong performance in the enterprise segment. The marketing team attributes a significant portion of this growth to the new product launch in March, which generated over 400 qualified leads within the first six weeks. Customer retention rates also improved by 8%, which the customer success team credits to the updated loyalty program introduced at the start of the year.
+
+On the operations side, the support team reduced average ticket resolution time from 36 hours to 21 hours after rolling out the new internal ticketing system in April. This improvement came despite a 15% increase in overall ticket volume, suggesting the new workflows are handling scale better than the previous system. Employee satisfaction scores in the support department also rose slightly, which leadership believes is linked to the reduced workload pressure.
+
+The finance team reported that operating costs stayed roughly flat this quarter, even with the additional headcount added to the sales organization. Two new hires joined the enterprise sales team in May, and both are expected to be fully ramped by the end of Q3. The company also renegotiated its cloud hosting contract, locking in a lower rate for the next 12 months.
+
+Looking ahead, leadership plans to expand into two new regional markets next quarter, starting with a pilot launch in the Pacific Northwest. A formal announcement and go-to-market plan will be shared with the wider team in the coming weeks. The board has approved additional budget to support this expansion, contingent on Q3 targets being met.
